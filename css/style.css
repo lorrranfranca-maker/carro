@@ -1,0 +1,49 @@
+.banner{
+        max-width: 1024px;
+        height: 400px;
+        margin: 0 auto;
+        background-image: url(../images/fundo.jpeg);
+        background-size: cover;
+        justify-content: space-between;
+        align-items: center;
+        display: flex;
+        padding: 50px;
+
+}
+
+.box1{
+    width: 500px;
+    height: 250px;
+}
+.box2 img{
+    width: 500px;
+    height: 330px;
+     
+}
+h2{
+    color: white;
+   
+}
+
+p{color: white;
+    margin-bottom: 50px;
+
+}
+
+@media screen and (max-width:1024px){
+        .banner{
+            flex-direction: column;
+           height: auto;
+    }
+
+        .box1{
+              width: 100%;
+             height: auto;}
+        .box2 img{
+                width: 100%;
+              height: auto;}
+
+    
+}
+
+
